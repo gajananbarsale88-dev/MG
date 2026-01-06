@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manisha ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    background: linear-gradient(to bottom, #ff416c, #ff4b2b);
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+    overflow: hidden;
+}
+
+.container {
+    padding: 30px 15px;
+    position: relative;
+    z-index: 5;
+}
+
+h1 { font-size: 32px; }
+
+.name {
+    font-size: 26px;
+    font-weight: bold;
+    color: #fff7c2;
+}
+
+.bigheart {
+    font-size: 70px;
+    animation: beat 1s infinite;
+}
+
+@keyframes beat {
+    0% {transform: scale(1);}
+    50% {transform: scale(1.2);}
+    100% {transform: scale(1);}
+}
+
+.code {
+    background: rgba(0,0,0,0.3);
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+    font-size: 16px;
+    text-align: left;
+}
+
+button {
+    margin-top: 25px;
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 25px;
+    border: none;
+    background: white;
+    color: #ff416c;
+    font-weight: bold;
+}
+
+/* Floating Hearts */
+.heart {
+    position: fixed;
+    bottom: -20px;
+    font-size: 22px;
+    animation: floatUp 6s linear forwards;
+}
+
+/* Magic Stars */
+.star {
+    position: fixed;
+    top: -10px;
+    font-size: 18px;
+    animation: fallDown 7s linear forwards;
+}
+
+@keyframes floatUp {
+    from {transform: translateY(0); opacity:1;}
+    to {transform: translateY(-100vh); opacity:0;}
+}
+
+@keyframes fallDown {
+    from {transform: translateY(0); opacity:1;}
+    to {transform: translateY(110vh); opacity:0;}
+}
+
+#surprise {
+    display: none;
+    margin-top: 25px;
+    font-size: 22px;
+    background: rgba(255,255,255,0.2);
+    padding: 15px;
+    border-radius: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>For My Love 💕</h1>
+    <div class="name">MANISHA ❤️</div>
+    <div class="bigheart">💖</div>
+
+    <div class="code">
+<pre>
+if (myHeart == "Manisha") {
+    love = "Forever";
+}
+
+while (life) {
+    I.love(Manisha);
+}
+
+Manisha + Me = Infinity;
+</pre>
+    </div>
+
+    <button onclick="showSurprise()">Tap for Surprise 💝</button>
+
+    <div id="surprise">
+        ✨ Manisha, you are the magic of my life.  
+        I love you forever ❤️
+    </div>
+</div>
+
+<script>
+function showSurprise(){
+    document.getElementById("surprise").style.display="block";
+}
+
+// Hearts
+setInterval(function(){
+    var h = document.createElement("div");
+    h.className = "heart";
+    h.innerHTML = "❤️";
+    h.style.left = Math.random()*100 + "vw";
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),6000);
+}, 400);
+
+// Stars
+setInterval(function(){
+    var s = document.createElement("div");
+    s.className = "star";
+    s.innerHTML = "✨";
+    s.style.left = Math.random()*100 + "vw";
+    document.body.appendChild(s);
+    setTimeout(()=>s.remove(),7000);
+}, 600);
+</script>
+
+</body>
+</html>
